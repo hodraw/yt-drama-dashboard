@@ -19,12 +19,9 @@ CHANNELS = [
     {"name": "甜梦剧场", "id": "UCYANeI_-jbGRXoZQrFBVY9w"},
     {"name": "Mini Drama777", "id": "UCR8kbE4RT723quTog78jRbg"},
     {"name": "世界短劇", "id": "UCUpppsP5x1KHIAwfIujFMIg"},
-    {"name": "苍龙剧场", "id": "UCcMyhLA_16r7B6Ud9GFGDKg"},
-    {"name": "頂好劇場ShortDrama", "id": "UCPCNrZCIV7LkrmR86cgNP9g"},
     {"name": "王者热血剧场", "id": "UC_aakc4eZBWKOt3l_ENCgng"},
     {"name": "风云剧场", "id": "UCKtxY6fus0ZSPitIwdLy29Q"},
-    {"name": "神漫剧场・真人版", "id": "UC8drAG0BV-uai3b2rplzmlw"},
-    {"name": "星梦AI社", "id": "UCUDZ-mp8iNVypuhFe9-CS5Q"}
+    {"name": "神漫剧场・真人版", "id": "UC8drAG0BV-uai3b2rplzmlw"}
 ]
 
 MAX_FETCH_HOURS = 336
